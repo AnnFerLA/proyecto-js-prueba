@@ -1,0 +1,5 @@
+function mostrarMensaje() {
+  const texto = document.getElementById("mensaje");
+  const hora = new Date().toLocaleTimeString();
+  texto.textContent = `¡Hola! Son las ${hora}`;
+}
