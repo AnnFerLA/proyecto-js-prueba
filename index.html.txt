@@ -35,6 +35,8 @@
 <body>
   <h1>Prueba de JavaScript</h1>
   <button onclick="mostrarMensaje()">Haz clic aquí</button>
+  <button onclick="mostrarFecha()">Mostrar fecha</button>
+
   <p id="mensaje"></p>
 
   <script src="script.js"></script>

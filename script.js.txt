@@ -3,3 +3,8 @@ function mostrarMensaje() {
   const hora = new Date().toLocaleTimeString();
   texto.textContent = `¡Hola! Son las ${hora}`;
 }
+function mostrarFecha() {
+  const texto = document.getElementById("mensaje");
+  const fecha = new Date().toLocaleDateString();
+  texto.textContent = `Hoy es ${fecha}`;
+}
