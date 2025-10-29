@@ -1,0 +1,25 @@
+# ============================
+# .gitignore para proyecto JS simple
+# ============================
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Carpetas de dependencias o build (si las llegas a usar)
+node_modules/
+dist/
+build/
+
+# Archivos de logs y temporales
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Archivos de entorno (si usas API keys)
+.env
